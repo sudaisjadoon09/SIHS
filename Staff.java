@@ -1,10 +1,6 @@
 // =====================================================
 // OOP CONCEPT: ABSTRACT CLASS + INHERITANCE CHAIN
 // =====================================================
-// Staff also extends Person — so we have a chain:
-//   Person  <—  Staff  <—  Doctor
-//   Person  <—  Staff  <—  Nurse
-// Staff adds fields that ALL staff share: staffId, salary, department
 
 public abstract class Staff extends Person {
 

@@ -2,9 +2,7 @@ import java.util.List;
 // =====================================================
 // OOP CONCEPT: SINGLETON DESIGN PATTERN
 // =====================================================
-// Singleton = only ONE object of this class can ever exist
-// Think of it like the hospital itself — there is only ONE hospital
-// We use this to store all our data in one place
+
 
 import java.util.ArrayList;
 

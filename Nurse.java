@@ -1,9 +1,7 @@
 // =====================================================
 // OOP CONCEPT: INHERITANCE + POLYMORPHISM
 // =====================================================
-// Nurse also extends Staff — same parent as Doctor
-// This shows how one parent class (Staff) can have
-// MANY different child classes
+
 
 public class Nurse extends Staff {
 

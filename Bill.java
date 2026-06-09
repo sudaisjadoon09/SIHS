@@ -58,5 +58,5 @@ public class Bill {
     public String getPatientName() { return patientName; }
 }
 
-// Added getter
+
 

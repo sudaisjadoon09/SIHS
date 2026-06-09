@@ -1,16 +1,13 @@
 // =====================================================
 // OOP CONCEPT: INHERITANCE + POLYMORPHISM
 // =====================================================
-// Doctor extends Staff, which extends Person
-// Doctor inherits: name, age, phone (from Person)
-//                  staffId, salary, department (from Staff)
-// Doctor ADDS: specialization, consultationFee
+
 
 public class Doctor extends Staff {
 
-    private String specialization;   // e.g. "Cardiologist", "Neurologist"
+    private String specialization;   
     private double consultationFee;
-    private boolean available;       // is the doctor free to take patients?
+    private boolean available;       
 
     // CONSTRUCTOR
     public Doctor(String staffId, String name, int age, String phone,
@@ -22,7 +19,7 @@ public class Doctor extends Staff {
         this.available       = true;   // doctor starts as available
     }
 
-    // POLYMORPHISM: Doctor's own version of showInfo()
+    // POLYMORPHISM
     @Override
     public void showInfo() {
         System.out.println("-------- DOCTOR INFO --------");
